@@ -163,7 +163,7 @@ Wiki's are one of the most powerful reproducibility tools that GitHub provides. 
 
 <br><br>
 
-The image above shows what you would see if you navigated to the PheKnowVec Wiki [Home](https://github.com/callahantiff/Abra-Collaboratory/wiki) page. In the green box, I'm pointing out the other wiki pages that have been created for this project. Currently, these pages have been organized into three sections (i.e. "Project Information", "Discussions", and "Analyses"). Wiki's are very flexible allowing for additional pages to easily be added as the project progresses. 
+The image above shows what you would see if you navigated to an Abra-Collaboratory project's Wiki page. In the green box, I'm pointing out the other wiki pages that have been created for this project. Currently, these pages have been organized into three sections (i.e. "Project Information", "Discussions", and "Analyses"). Wiki's are very flexible allowing for additional pages to easily be added as the project progresses. 
 
 <br>
 
