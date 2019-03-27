@@ -1,7 +1,3 @@
-This page documents our attempt to implement reproducible research in every aspect of our are projects using GitHub. Why GitHub? Honestly, because there are several built-in functions that make it well-suited for out-of-the-box use as a reproducible research platform. In this post we will introduce several native GitHub tools and provide examples of how we use them to make our projects reproducible. It is our hope that this post will be useful to collaborators, regardless of their experience with GitHub.
-
-Finally, we have drafted some simple [guidelines](https://github.com/callahantiff/Abra-Collaboratory/wiki/My-Reproducible-Repository-Guidelines-%F0%9F%98%83) that we (and hopefully our collaborators 😄) fill follow in our quest for reproducibility.
-
 ### Tour of GitHub   
 * [Notifications](#notifications)
 * [Homepage](#homepage)
@@ -9,8 +5,6 @@ Finally, we have drafted some simple [guidelines](https://github.com/callahantif
 * [Milestones](#milestones)
 * [Project Boards](#project-boards)
 * [Wiki](#wiki)
-* [Other Ways to be Reproducible](#other-ways-to-be-reproducible)
-    
 
 ***
 ### Tour of GitHub
@@ -173,26 +167,6 @@ The image above shows what you would see if you navigated to the PheKnowVec Wiki
 
 <br>
 
-_____
-
-### Other Ways to be Reproducible
-It's worth noting that GitHub is not the only way to implement a reproducible research environment. I highly recommend [ReproducibleReserach.net](https://reproducibleresearch.net/), which provides helpful blogs, links to resources, and also celebrates those in field who are currently conducting research in a reproducible way. Other platforms/tools/environments include:
-  - **Interactive Programming Environments**
-    - [R Studio](https://www.rstudio.com/): a book, [Reproducible Research with R and R Studio](https://www.taylorfrancis.com/books/9781498715386), was recently published and described how to use these tools to enable reproducible science
-    - [Jupyter notebooks](http://jupyter.org/)
-    - [Galaxy](https://galaxyproject.org/)
-    - [Code Ocean](https://codeocean.com/)
-    - [ResearchCompendia](http://researchcompendia.science) 
-    - [RunMyCode](http://www.runmycode.org/)
-  - **Containers**
-    - [Docker](https://www.docker.com/), example implementations:
-      - [Reproducible data science environments with Docker](https://chapmandu2.github.io/post/2018/05/26/reproducible-data-science-environments-with-docker/)
-      - [Using Docker for Reproducible Research](http://tiffanytimbers.com/Using-docker-for-reproducible-research/)
-      - [Conducting reproducible research with Docker](http://www.derekmpowell.com/posts/2018/02/docker-tutorial-1/)
-  
-  - **Full Compute-to-Publish Environments**
-    - [Whole Tale](https://wholetale.org/): recent publication can be found [here](https://www.sciencedirect.com/science/article/pii/S0167739X17310695#fig4)
-    - [CoRe2](http://core2project.org/)
 ______
 
 _Return to [Menu](#tour-of-github)_
