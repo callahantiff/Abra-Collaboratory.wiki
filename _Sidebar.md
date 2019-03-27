@@ -4,7 +4,7 @@
 
 ## Enabling Reproducible Research  
 - [[Using GitHub as a Reproducible Research Platform]]  
-- [[My Reproducible Repository Guidelines 😃]]
+- [[Our Reproducible Repository Guidelines 😃]]
 
 ## Discussions  
  - [[Project Meetings]] 
