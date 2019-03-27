@@ -6,8 +6,6 @@
 * [Project Boards](#project-boards)
 * [Wiki](#wiki)
 
-***
-### Tour of GitHub
 ___
 
 ### Notifications
