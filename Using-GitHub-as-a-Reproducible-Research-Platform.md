@@ -6,6 +6,7 @@
 * [Project Boards](#project-boards)
 * [Wiki](#wiki)
 
+NOTE. The following tutorial provides a detailed overview of how the [PheKnowVec](https://github.com/callahantiff/PheKnowVec) project implements the Abra-Collaboratory framework.
 ___
 
 ### Notifications
