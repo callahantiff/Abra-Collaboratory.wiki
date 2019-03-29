@@ -3,7 +3,7 @@
 <img align="left" src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/trouble_for_science.png" width="300" height="500">
 
 **Collaborators**   
-[Harrison Pielke-Lombardo](https://github.com/tuh8888) 
+[Harrison Pielke-Lombardo](https://github.com/tuh8888)   
 [Emily Mastej](https://github.com/emastej)
 
 ###### _Those who fork and implement this framework will be added as collaborator!_  
