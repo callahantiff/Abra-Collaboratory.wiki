@@ -152,7 +152,8 @@ The three boards that comprise this project are: **New Tasks**, **In Progress**,
 <br>
 
 ### Wiki
-> _**"You can host documentation for your repository in a wiki, so that others can use and contribute to your project.** Every GitHub Enterprise repository comes equipped with a section for hosting documentation, called a wiki. You can use your repository's wiki to share long-form content about your project, such as how to use it, how you designed it, or its core principles." [GitHub - About Wikis](https://help.github.com/en/enterprise/2.16/user/articles/about-wikis)_
+
+> _**"You can host documentation for your repository in a wiki, so that others can use and contribute to your project.** Every GitHub repository comes equipped with a section for hosting documentation, called a wiki. You can use your repository's wiki to share long-form content about your project, such as how to use it, how you designed it, or its core principles." [GitHub - About Wikis](https://help.github.com/en/articles/about-wikis)_
 
 Wiki's are one of the most powerful reproducibility tools that GitHub provides. As described in the documentation, Wiki's are meant to provide additional information on a project and in my case, will be used to help keep collaborators up to speed, provide detailed information regarding project decisions, and track accomplishments (i.e. publications and conference submissions).
 
