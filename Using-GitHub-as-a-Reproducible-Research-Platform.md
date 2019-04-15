@@ -11,10 +11,10 @@
 To ensure that you only get sent emails form GitHub when you are specifically `@mentioned` or assigned to an issue or when big changes to the code base are made, you need to update your notifications. This change will prevent you from getting annoyed with me by ensuring that you are only notified when something <u>ACTUALLY</u> needs your attention. To make this change see the two-step instructions and screenshot below.
 
 **Steps**:
-- Go to the “UnWatch” drop-down in the [Abra-Collaboratory repository](https://github.com/callahantiff/Abra-Collaboratory)
+- Go to the “UnWatch” drop-down in the repository
 - You will notice when you click on the arrow that “Watching” will be checked (by default), change this to “Releases only”
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/GitHub_settings.png">
+![](../../raw/master/resources/documentation/images/wiki/GitHub_settings.png)
 
 That’s it!
 
@@ -24,7 +24,7 @@ When you search for and navigate to a repository on GitHub, you will be taken to
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/homepage_1.png">
+![](../../raw/master/resources/documentation/images/wiki/homepage_1.png)
 
 <br><br>
 
@@ -41,7 +41,7 @@ If you were to click on the **Issues** tab from the current repository, you woul
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/issues_1.png">
+![](../../raw/master/resources/documentation/images/wiki/issues_1.png)
 
 <br><br>
 
@@ -51,7 +51,7 @@ A new issues is created by clicking on the green "**New Issue**" button, which w
 
 <br><br>
 
-<img  src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/issues_2.png">
+![](../../raw/master/resources/documentation/images/wiki/issues_2.png)
 
 <br><br>
 
@@ -72,7 +72,7 @@ Once you have selected the type of issue you want to submit, you will be present
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/issues_3.png">
+![](../../raw/master/resources/documentation/images/wiki/issues_3.png)
 
 <br><br>
 
@@ -84,7 +84,7 @@ Aside from these two components, there are other things that you should consider
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/issues_4.png">
+![](../../raw/master/resources/documentation/images/wiki/issues_4.png)
 
 <br><br>
 
@@ -98,12 +98,12 @@ Once the issue template is filled out, preview it and then submit it. Once submi
 
 <br><br>
 
-<img  src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/issues_5.png">
+![](../../raw/master/resources/documentation/images/wiki/issues_5.png)
 
 <br><br>
 
 In this image, you will see **blue** and **green** boxes:
-- **Blue Box**: In this box, I am pointing out how you can include collaborators in your issue, without assigning it to them (when you assign an issue to someone you are asking them to address it). when the `@` symbol is used with a collaborator's username (e.g. `@callahantiff`), that person receives a notification that they have been mentioned or referenced in an issue. It's most commonly used when you want to ask someone a question or make them aware of an issue.
+- **Blue Box**: In this box, I am pointing out how you can include collaborators in your issue, without assigning it to them (when you assign an issue to someone you are asking them to address it). when the `@` symbol is used with a collaborator's username (e.g. `@GitHubUsername`), that person receives a notification that they have been mentioned or referenced in an issue. It's most commonly used when you want to ask someone a question or make them aware of an issue.
 - **Green Box:** In this box, you will see confirmation of the _Assignees_, _[Milestones](#milestones)_, and the progress of the issue with respect to a _[Project Board](#projects-board)_. As a reminder, all of these items options that are selected when creating a new issue request.
 
 <br>
@@ -115,7 +115,7 @@ As shown in the image below, milestones can be reached from the [Issues](#issues
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/milestones_1.png">
+![](../../raw/master/resources/documentation/images/wiki/milestones_1.png)
 
 <br><br>
 
@@ -130,7 +130,7 @@ Shown in the image below, we have created three projects within the repository.
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/projects_1.png">
+![](../../raw/master/resources/documentation/images/wiki/projects_1.png)
 
 <br><br>
 
@@ -140,7 +140,7 @@ If we click on the "Manuscript Tasks" project, you will see three boards (shown 
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/projects_2.png">
+![](../../raw/master/resources/documentation/images/wiki/projects_2.png)
 
 <br><br>
 
@@ -156,7 +156,7 @@ Wiki's are one of the most powerful reproducibility tools that GitHub provides. 
 
 <br> 
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/wiki_home.png">
+![](../../raw/master/resources/documentation/images/wiki/wiki_home.png)
 
 <br><br>
 
