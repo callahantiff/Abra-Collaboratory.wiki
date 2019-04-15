@@ -1,6 +1,6 @@
 ## Abra-Collaboratory
 
-<img align="left" src="raw/master/resources/documentation/images/wiki/trouble_for_science.png" width="300" height="500">
+<img align="left" src="../raw/master/resources/documentation/images/wiki/trouble_for_science.png" width="300" height="500">
 
 **Collaborators**   
 [Harrison Pielke-Lombardo](https://github.com/tuh8888)   
