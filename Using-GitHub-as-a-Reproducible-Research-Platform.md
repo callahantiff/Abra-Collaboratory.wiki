@@ -6,9 +6,6 @@
 * [Project Boards](#project-boards)
 * [Wiki](#wiki)
 
-_**NOTE.** The following tutorial provides a detailed overview of how the [PheKnowVec](https://github.com/callahantiff/PheKnowVec) project implements the Abra-Collaboratory framework.  Please use it as an example of how this framework can be leveraged in your work._
-___
-
 ### Notifications
 **_Before we get started, please update notifications for this repository!!_**  
 To ensure that you only get sent emails form GitHub when you are specifically `@mentioned` or assigned to an issue or when big changes to the code base are made, you need to update your notifications. This change will prevent you from getting annoyed with me by ensuring that you are only notified when something <u>ACTUALLY</u> needs your attention. To make this change see the two-step instructions and screenshot below.
@@ -129,7 +126,7 @@ As described above, milestones can be thought of as project goals comprised of s
 ### Project Boards
 > _**"Project boards on GitHub help you organize and prioritize your work.** You can create project boards for specific feature work, comprehensive roadmaps, or even release checklists. With project boards, you have the flexibility to create customized workflows that suit your needs. Project boards are made up of issues, pull requests, and notes that are categorized as cards in columns of your choosing. You can drag and drop or use keyboard shortcuts to reorder cards within a column, move cards from column to column, and change the order of columns. Project board cards contain relevant metadata for issues and pull requests, like labels, assignees, the status, and who opened it. You can view and make lightweight edits to issues and pull requests within your project board by clicking on the issue or pull request's title." [GitHub - About Project Boards](https://help.github.com/en/articles/about-project-boards)_
 
-Shown in the image below, we have created three projects within the PheKnowVec repository.
+Shown in the image below, we have created three projects within the repository.
 
 <br><br>
 
