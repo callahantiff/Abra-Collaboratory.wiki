@@ -20,6 +20,6 @@ Clicking on the "Go to issue for full details" button, which is highlighted by a
 
 <br><br>
 
-<img src="../../raw/master/resources/documentation/images/wiki/meeting_minutes_2.png">
+<img src="../raw/master/resources/documentation/images/wiki/meeting_minutes_2.png">
 
 <br><br>
