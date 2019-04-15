@@ -2,7 +2,7 @@
 This page provides a record of project-related meetings and discussions. The goal of this page is to help keep collaborators informed about key-ideas and important discussion points related to this project.
 
 ### Meetings Minutes Project  
-When you first navigate to the project you will see a screen similar to what I am showing in the image below. This image provides an overview of the [Meeting Minutes Project](https://github.com/callahantiff/Abra-Collaboratory/projects/1) boards. For this project, there are two boards: 
+When you first navigate to the project you will see a screen similar to what I am showing in the image below. This image provides an overview of the [Meeting Minutes Project](../../projects/1) boards. For this project, there are two boards: 
 1. **Scheduled Meetings:** contains issues for meetings that are scheduled or issues for past meetings with open **TODO** tasks
     - Meeting issues will be opened prior to a scheduled meeting
     - Meeting attendees will be mentioned in the issue so that they have opportunity to review the proposed meeting agenda and suggest changes
@@ -12,7 +12,7 @@ When you first navigate to the project you will see a screen similar to what I a
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/meeting_minutes_1.png">
+<img src="../../raw/master/resources/documentation/images/wiki/meeting_minutes_1.png">
 
 <br><br>
 
@@ -20,6 +20,6 @@ Clicking on the "Go to issue for full details" button, which is highlighted by a
 
 <br><br>
 
-<img src="https://github.com/callahantiff/Abra-Collaboratory/blob/master/resources/documentation/images/wiki/meeting_minutes_2.png">
+<img src="../../raw/master/resources/documentation/images/wiki/meeting_minutes_2.png">
 
 <br><br>
