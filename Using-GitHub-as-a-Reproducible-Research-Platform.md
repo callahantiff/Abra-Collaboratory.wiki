@@ -14,7 +14,7 @@ To ensure that you only get sent emails form GitHub when you are specifically `@
 - Go to the “UnWatch” drop-down in the repository
 - You will notice when you click on the arrow that “Watching” will be checked (by default), change this to “Releases only”
 
-<img src="raw/master/resources/documentation/images/wiki/GitHub_settings.png">
+![GitHub_settings](../../raw/master/resources/documentation/images/wiki/GitHub_settings.png)
 
 That’s it!
 
@@ -24,7 +24,7 @@ When you search for and navigate to a repository on GitHub, you will be taken to
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/homepage_1.png)
+![homepage_1](../../raw/master/resources/documentation/images/wiki/homepage_1.png)
 
 <br><br>
 
@@ -41,7 +41,7 @@ If you were to click on the **Issues** tab from the current repository, you woul
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/issues_1.png)
+![issues_1](../../raw/master/resources/documentation/images/wiki/issues_1.png)
 
 <br><br>
 
@@ -51,7 +51,7 @@ A new issues is created by clicking on the green "**New Issue**" button, which w
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/issues_2.png)
+![issues_2](../../raw/master/resources/documentation/images/wiki/issues_2.png)
 
 <br><br>
 
@@ -72,7 +72,7 @@ Once you have selected the type of issue you want to submit, you will be present
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/issues_3.png)
+![issues_3](../../raw/master/resources/documentation/images/wiki/issues_3.png)
 
 <br><br>
 
@@ -84,7 +84,7 @@ Aside from these two components, there are other things that you should consider
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/issues_4.png)
+![issues_4](../../raw/master/resources/documentation/images/wiki/issues_4.png)
 
 <br><br>
 
@@ -98,7 +98,7 @@ Once the issue template is filled out, preview it and then submit it. Once submi
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/issues_5.png)
+![issues_5](../../raw/master/resources/documentation/images/wiki/issues_5.png)
 
 <br><br>
 
@@ -115,7 +115,7 @@ As shown in the image below, milestones can be reached from the [Issues](#issues
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/milestones_1.png)
+![milestones_1](../../raw/master/resources/documentation/images/wiki/milestones_1.png)
 
 <br><br>
 
@@ -130,7 +130,7 @@ Shown in the image below, we have created three projects within the repository.
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/projects_1.png)
+![projects_1](../../raw/master/resources/documentation/images/wiki/projects_1.png)
 
 <br><br>
 
@@ -140,7 +140,7 @@ If we click on the "Manuscript Tasks" project, you will see three boards (shown 
 
 <br><br>
 
-![](../../raw/master/resources/documentation/images/wiki/projects_2.png)
+![projects_2](../../raw/master/resources/documentation/images/wiki/projects_2.png)
 
 <br><br>
 
@@ -156,7 +156,7 @@ Wiki's are one of the most powerful reproducibility tools that GitHub provides. 
 
 <br> 
 
-![](../../raw/master/resources/documentation/images/wiki/wiki_home.png)
+![wiki_home](../../raw/master/resources/documentation/images/wiki/wiki_home.png)
 
 <br><br>
 
