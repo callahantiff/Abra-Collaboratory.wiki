@@ -14,7 +14,7 @@ To ensure that you only get sent emails form GitHub when you are specifically `@
 - Go to the “UnWatch” drop-down in the repository
 - You will notice when you click on the arrow that “Watching” will be checked (by default), change this to “Releases only”
 
-<img src="../../raw/master/resources/documentation/images/wiki/GitHub_settings.png">
+<img src="../../../raw/master/resources/documentation/images/wiki/GitHub_settings.png">
 
 That’s it!
 
