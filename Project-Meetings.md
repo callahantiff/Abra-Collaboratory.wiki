@@ -12,7 +12,7 @@ When you first navigate to the project you will see a screen similar to what I a
 
 <br><br>
 
-<img src="../../raw/master/resources/documentation/images/wiki/meeting_minutes_1.png">
+<img src="../raw/master/resources/documentation/images/wiki/meeting_minutes_1.png">
 
 <br><br>
 
