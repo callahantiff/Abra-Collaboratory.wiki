@@ -52,4 +52,4 @@ Now that you have an idea of what GitHub tools are available, we'd like to provi
 
 ____
 
-If you have any suggestions for additional guidelines, please let us know [here](https://github.com/callahantiff/Abra-Collaboratory/issues/new?assignees=&labels=Wiki&template=wiki.md&title=).
+If you have any suggestions for additional guidelines, please let us know [here](../../issues/new?assignees=&labels=Wiki&template=wiki.md&title=)
