@@ -4,7 +4,8 @@
 
 **Collaborators**   
 [Harrison Pielke-Lombardo](https://github.com/tuh8888)   
-[Emily Mastej](https://github.com/emastej)
+[Emily Mastej](https://github.com/emastej)  
+[Seth Russell](https://github.com/magic-lantern)
 
 ###### _Those who fork and implement this framework will be added as collaborator!_  
 ***
